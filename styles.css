@@ -75,11 +75,12 @@ h1 {
 .bar i { display: block; height: 100%; width: 0; border-radius: 3px; background: var(--c); }
 .num { font: 600 .74rem/1 var(--mono); color: var(--text); white-space: nowrap; }
 .go {
-  display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding: 10px 18px; border-radius: 99px;
+  display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding: 10px 18px; border-radius: 99px; white-space: nowrap;
   border: 1px solid color-mix(in srgb, var(--c) 35%, transparent); color: var(--c); font: 700 .88rem/1 var(--sans);
   transition: background .25s, color .25s, border-color .25s;
 }
-.swap + .go, .prog + .go { margin-top: 22px; }
+.swap { margin-bottom: 22px; }
+.prog { margin: -8px 0 22px; } /* the button sits on the bottom edge, so it lines up across every box */
 .go i { font-style: normal; transition: transform .25s; }
 .card:hover .go, .card:focus-visible .go { background: var(--c); border-color: var(--c); color: #06080c; }
 .card:hover .go i, .card:focus-visible .go i { transform: translateX(4px); }
@@ -110,10 +111,10 @@ h1 {
   .icon { grid-area: ico; width: 52px; height: 52px; border-radius: 13px; }
   .kicker, .desc-h { display: none; }
   .card h2 { grid-area: title; margin: 0; font-size: 1.15rem; align-self: end; }
-  .swap { grid-area: tag; margin-top: 2px; }
+  .swap { grid-area: tag; margin: 2px 0 0; }
   .tagline { font-size: .88rem; }
   .card:hover .tagline { opacity: 1; transform: none; }
-  .prog { grid-area: prog; margin-top: 10px; }
+  .prog { grid-area: prog; margin: 10px 0 0; }
   .go { grid-area: go; margin: 0 !important; padding: 0; border: 0; font-size: 0; }
   .card:hover .go { background: none; color: var(--c); }
   .go i { font-size: 1.2rem; }
