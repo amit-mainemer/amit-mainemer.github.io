@@ -22,7 +22,7 @@ Because every course is on the same origin, `app.js` reads each course's saved p
 
 ## Adding a roadmap
 
-1. Copy an `<a class="card">` box in `index.html` and change its `data-key`, link, colour (`--c`), icon and text.
+1. Copy an `<a class="card">` box in `index.html` and change its `data-key`, link, colour (`--c`) and text. The icon is loaded from the roadmap itself (`<roadmap>/favicon.svg`), so it always matches.
 2. Add its storage key and lesson total to `ROADMAPS` in `app.js`.
 3. Update the "4 free roadmaps" pill.
 
