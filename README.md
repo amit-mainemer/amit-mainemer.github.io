@@ -18,13 +18,15 @@ no tracking. GitHub Pages serves this repository at the root of `amit-mainemer.g
 course sites.
 
 Because every course is on the same origin, `app.js` reads each course's saved progress from
-`localStorage` (read-only) and shows it on its card, with a link back to the last lesson.
+`localStorage` (read-only) and shows it on its box, which then links straight back to the last lesson.
 
 ## Adding a roadmap
 
-1. Add an `<article class="layer">` card in `index.html` (copy one and change `data-key`, link and text).
+1. Copy an `<a class="card">` box in `index.html` and change its `data-key`, link, colour (`--c`), icon and text.
 2. Add its storage key and lesson total to `ROADMAPS` in `app.js`.
-3. Update the totals strip in the hero.
+3. Update the "4 free roadmaps" pill.
+
+The page is designed to fit on one screen: four boxes in a row on desktop, compact rows on phones.
 
 To preview locally: `python3 -m http.server 5200` in this folder.
 
