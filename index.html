@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deep Stack · Hands-on roadmaps from the kernel to AI agents</title>
+  <meta name="description" content="Free, self-paced, hands-on roadmaps across the stack: offensive security, AI infrastructure, training your own LLMs and building AI agents. No sign-up." />
+  <meta name="theme-color" content="#07090d" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Deep Stack" />
+  <meta property="og:description" content="Hands-on roadmaps from the kernel to AI agents. Free, self-paced, no sign-up." />
+  <meta property="og:url" content="https://amit-mainemer.github.io/" />
+  <meta property="og:image" content="https://amit-mainemer.github.io/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#roadmaps">Skip to the roadmaps</a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="./" aria-label="Deep Stack home">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#mark" /></svg>
+        <span>Deep Stack</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#roadmaps">Roadmaps</a>
+        <a href="#start">Where to start</a>
+        <a href="https://github.com/amit-mainemer" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-grid">
+      <div class="hero-text">
+      <p class="eyebrow"><span class="dot"></span> Free · hands-on · no sign-up</p>
+      <h1>
+        <span class="word" aria-hidden="true">Deep<br />Stack</span>
+        <span class="sr">Deep Stack:</span>
+        <span class="tag">Hands-on roadmaps from the <em class="c-sec">kernel</em> to <em class="c-agent">AI agents</em>.</span>
+      </h1>
+      <p class="lede">
+        Four self-paced courses that go down the whole stack: how systems get broken, how GPU clusters are built,
+        how to train your own language models and how to ship agents on top of them. Every lesson ends in something
+        you do, not just something you read.
+      </p>
+      <div class="hero-cta">
+        <a class="btn" href="#roadmaps">Browse the roadmaps</a>
+        <a class="btn ghost" href="#start">Not sure where to start?</a>
+      </div>
+      </div>
+      <svg class="iso" viewBox="0 0 500 470" role="img" aria-label="Three stacked layers, agents on top of models on top of infrastructure, with security running through all of them">
+        <defs>
+          <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ee08f" stop-opacity=".0"/><stop offset=".15" stop-color="#3ee08f" stop-opacity=".9"/><stop offset=".85" stop-color="#3ee08f" stop-opacity=".9"/><stop offset="1" stop-color="#3ee08f" stop-opacity="0"/></linearGradient>
+        </defs>
+        <!-- plates drawn bottom to top; each is a rhombus top + two side faces -->
+        <g class="plate p3" style="--c:#7cc8ff">
+          <path class="side-l" d="M40 330 210 415v22L40 352Z"/><path class="side-r" d="M210 415 380 330v22l-170 85Z"/>
+          <path class="face" d="M210 245 380 330 210 415 40 330Z"/>
+          <g class="rack"><path d="M150 330h120M130 320h80M200 342h90" /></g>
+          <text x="392" y="352">L1 · INFRA</text>
+        </g>
+        <g class="plate p2" style="--c:#f6b44b">
+          <path class="side-l" d="M40 220 210 305v22L40 242Z"/><path class="side-r" d="M210 305 380 220v22l-170 85Z"/>
+          <path class="face" d="M210 135 380 220 210 305 40 220Z"/>
+          <g class="net"><circle cx="160" cy="220" r="5"/><circle cx="210" cy="195" r="5"/><circle cx="210" cy="245" r="5"/><circle cx="260" cy="220" r="5"/><path d="M160 220 210 195 260 220 210 245Z M160 220h100"/></g>
+          <text x="392" y="242">L2 · MODELS</text>
+        </g>
+        <g class="plate p1" style="--c:#a78bfa">
+          <path class="side-l" d="M40 110 210 195v22L40 132Z"/><path class="side-r" d="M210 195 380 110v22l-170 85Z"/>
+          <path class="face" d="M210 25 380 110 210 195 40 110Z"/>
+          <g class="agent"><circle cx="210" cy="100" r="16"/><path d="M178 122c10-10 54-10 64 0"/></g>
+          <text x="392" y="132">L3 · AGENTS</text>
+        </g>
+        <g class="beam">
+          <rect x="296" y="0" width="4" height="470" fill="url(#beam)"/>
+          <circle class="ping" cx="298" cy="150" r="5"/>
+          <text x="296" y="462" text-anchor="middle">SECURITY · EVERY LAYER</text>
+        </g>
+      </svg>
+      </div>
+
+      <dl class="totals" aria-label="Across all roadmaps">
+        <div><dt>Roadmaps</dt><dd>4</dd></div>
+        <div><dt>Written lessons</dt><dd>127</dd></div>
+        <div><dt>Hands-on labs</dt><dd>47</dd></div>
+        <div><dt>Practice questions</dt><dd>457</dd></div>
+      </dl>
+
+      <div class="you" id="you" hidden>
+        <span class="you-label">Your progress across the stack</span>
+        <span class="segs" id="you-bar" aria-hidden="true"></span>
+        <span class="you-num" id="you-num"></span>
+      </div>
+    </section>
+
+    <section class="stack-sec wrap" id="roadmaps" aria-labelledby="roadmaps-h">
+      <div class="sec-head">
+        <p class="eyebrow">The stack</p>
+        <h2 id="roadmaps-h">Pick a layer. <span class="muted">Go as deep as you like.</span></h2>
+      </div>
+
+      <div class="stack">
+        <div class="layers">
+          <!-- L3 Agents -->
+          <article class="layer" data-key="aai" style="--c: var(--agent)">
+            <a class="layer-link" href="nvidia-aai-certificate-training/" aria-label="Open the Agentic AI roadmap"></a>
+            <div class="layer-rail"><span>L3</span><span>Agents</span></div>
+            <div class="layer-body">
+              <div class="layer-top">
+                <span class="cert">NVIDIA NCP-AAI</span>
+                <span class="status" data-status></span>
+              </div>
+              <h3>Agentic AI</h3>
+              <p>Design, build, evaluate and run AI agents: architectures and multi-agent topologies, tool contracts, planning and memory, RAG, guardrails and the NVIDIA platform.</p>
+              <ul class="chips">
+                <li><b>31</b> lessons</li><li><b>10</b> modules</li><li><b>154</b> practice questions</li><li>66-question mock exam</li><li>~6 h</li>
+              </ul>
+              <div class="prog" data-prog hidden><span class="segs"></span><span class="prog-num"></span></div>
+              <span class="go" data-go>Open the roadmap <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+
+          <!-- L2 Models -->
+          <article class="layer" data-key="genl" style="--c: var(--model)">
+            <a class="layer-link" href="nvidia-ncp-genl-llm-training/" aria-label="Open the Train your own LLM roadmap"></a>
+            <div class="layer-rail"><span>L2</span><span>Models</span></div>
+            <div class="layer-body">
+              <div class="layer-top">
+                <span class="cert">NVIDIA NCP-GENL</span>
+                <span class="status" data-status></span>
+              </div>
+              <h3>Train your own LLM</h3>
+              <p>From what a neuron is to a hand-written training loop, then tokenizers, pretraining, LoRA and QLoRA, DPO, distributed training, quantization and serving. Starts from zero.</p>
+              <ul class="chips">
+                <li><b>45</b> lessons with video</li><li><b>16</b> PyTorch labs</li><li><b>171</b> practice questions</li><li>65-question mock exam</li><li>~25 h</li>
+              </ul>
+              <div class="prog" data-prog hidden><span class="segs"></span><span class="prog-num"></span></div>
+              <span class="go" data-go>Open the roadmap <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+
+          <!-- L1 Infrastructure -->
+          <article class="layer" data-key="aii" style="--c: var(--infra)">
+            <a class="layer-link" href="nvidia-infra-aii-certificate-training/" aria-label="Open the AI Infrastructure roadmap"></a>
+            <div class="layer-rail"><span>L1</span><span>Infra</span></div>
+            <div class="layer-body">
+              <div class="layer-top">
+                <span class="cert">NVIDIA NCP-AII</span>
+                <span class="status" data-status></span>
+              </div>
+              <h3>AI Infrastructure</h3>
+              <p>Take GPU servers from the loading dock to a validated cluster: bring-up, BMC and firmware, BlueField DPUs, networking, the control plane, cluster testing and troubleshooting.</p>
+              <ul class="chips">
+                <li><b>20</b> lessons</li><li><b>5</b> modules with video</li><li><b>132</b> practice questions</li><li>70-question mock exam</li><li>~5 h</li>
+              </ul>
+              <div class="prog" data-prog hidden><span class="segs"></span><span class="prog-num"></span></div>
+              <span class="go" data-go>Open the roadmap <i aria-hidden="true">→</i></span>
+            </div>
+          </article>
+
+          <div class="bedrock" aria-hidden="true"><span>silicon</span><span>kernel</span><span>network</span><span>web</span></div>
+        </div>
+
+        <!-- Cross-cutting: Security -->
+        <article class="layer sec" data-key="sec" style="--c: var(--sec)">
+          <a class="layer-link" href="cybersec-academy/" aria-label="Open the Security Academy roadmap"></a>
+          <div class="layer-rail"><span>L*</span><span>Every layer</span></div>
+          <div class="layer-body">
+            <div class="layer-top">
+              <span class="cert">Offensive security</span>
+              <span class="status" data-status></span>
+            </div>
+            <h3>Security Academy</h3>
+            <p>Every layer above can be broken. Learn how, in a simulated terminal and browser: Linux, recon, the OWASP core, injection and RCE, auth, then privilege escalation, CVEs and the kernel.</p>
+            <ul class="chips">
+              <li><b>31</b> in-browser labs</li><li><b>12</b> modules, 5 live</li><li><b>12</b> kickoff videos</li><li>Points and flags</li>
+            </ul>
+            <pre class="mini-term" aria-hidden="true"><span class="p">$</span> sudo -l
+(root) NOPASSWD: /usr/bin/find
+<span class="p">$</span> sudo find . -exec /bin/sh \;
+<span class="hl"># id</span>
+uid=0(root)</pre>
+            <div class="prog" data-prog hidden><span class="segs"></span><span class="prog-num"></span></div>
+            <span class="go" data-go>Open the roadmap <i aria-hidden="true">→</i></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="start wrap" id="start" aria-labelledby="start-h">
+      <div class="sec-head">
+        <p class="eyebrow">Where to start</p>
+        <h2 id="start-h">Start from what you do today.</h2>
+      </div>
+      <ol class="paths">
+        <li style="--c: var(--model)">
+          <span class="who">Never trained a neural network?</span>
+          <a href="nvidia-ncp-genl-llm-training/">Begin with the two foundation modules of <b>Train your own LLM</b> <i aria-hidden="true">→</i></a>
+        </li>
+        <li style="--c: var(--sec)">
+          <span class="who">Backend or full-stack engineer?</span>
+          <a href="cybersec-academy/">See your own stack from the attacker's side in <b>Security Academy</b> <i aria-hidden="true">→</i></a>
+        </li>
+        <li style="--c: var(--agent)">
+          <span class="who">Building with LLM APIs at work?</span>
+          <a href="nvidia-aai-certificate-training/">Learn agent patterns, evaluation and guardrails in <b>Agentic AI</b> <i aria-hidden="true">→</i></a>
+        </li>
+        <li style="--c: var(--infra)">
+          <span class="who">Running GPUs, Kubernetes or a datacenter?</span>
+          <a href="nvidia-infra-aii-certificate-training/">Go from bare metal to a validated cluster in <b>AI Infrastructure</b> <i aria-hidden="true">→</i></a>
+        </li>
+      </ol>
+    </section>
+
+    <section class="how wrap" aria-labelledby="how-h">
+      <h2 id="how-h" class="sr">How the roadmaps work</h2>
+      <div class="how-grid">
+        <div><span class="how-k">01</span><h3>Free and open source</h3><p>No paywall, no ads, no tracking. Every course is a public GitHub repository.</p></div>
+        <div><span class="how-k">02</span><h3>No account</h3><p>Progress is saved in your browser and shows up on this page too. Nothing is sent anywhere.</p></div>
+        <div><span class="how-k">03</span><h3>Hands-on</h3><p>Labs in a simulated terminal and browser, runnable PyTorch notebooks, quizzes and timed mock exams.</p></div>
+        <div><span class="how-k">04</span><h3>Exam-aligned</h3><p>The NVIDIA tracks follow each official blueprint, domain by domain and weighted the same way.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span class="brand small"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#mark" /></svg> Deep Stack</span>
+    <span class="muted">Built by <a href="https://github.com/amit-mainemer" rel="noopener">Amit Mainemer</a>. Not affiliated with NVIDIA. Only test systems you own or have written permission to test.</span>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 32 32">
+      <path d="M16 3 29 9.5 16 16 3 9.5Z" fill="#a78bfa" />
+      <path d="M3 15.5 16 22l13-6.5" fill="none" stroke="#f6b44b" stroke-width="2.6" stroke-linejoin="round" />
+      <path d="M3 21.5 16 28l13-6.5" fill="none" stroke="#3ee08f" stroke-width="2.6" stroke-linejoin="round" />
+    </symbol>
+  </svg>
+  <script src="app.js" defer></script>
+</body>
+</html>
